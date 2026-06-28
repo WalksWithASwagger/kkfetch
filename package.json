@@ -1,0 +1,30 @@
+{
+  "name": "kkfetch",
+  "version": "0.1.0",
+  "description": "neofetch, but it's Kris Krüg. the future belongs to the weird.",
+  "bin": {
+    "kkfetch": "bin/kkfetch.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bin/kkfetch.js",
+    "demo": "node bin/kkfetch.js && node bin/kkfetch.js --cascadia"
+  },
+  "keywords": [
+    "neofetch",
+    "ascii-art",
+    "kris-krug",
+    "bc-ai",
+    "profile-card",
+    "cli"
+  ],
+  "author": "Kris Krüg (@WalksWithASwagger)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "bin/",
+    "lib/"
+  ]
+}
